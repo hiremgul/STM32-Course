@@ -1,0 +1,7 @@
+../Core/Src/main.c:80:9:Read_Register_with_I2C	40	static
+../Core/Src/main.c:103:6:Write_Register_with_I2C	40	static
+../Core/Src/main.c:119:5:main	16	static
+../Core/Src/main.c:182:6:SystemClock_Config	88	static
+../Core/Src/main.c:229:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:263:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:299:6:Error_Handler	4	static,ignoring_inline_asm

@@ -1,0 +1,7 @@
+../Core/Src/main.c:80:9:Read_Register_with_I2C	1
+../Core/Src/main.c:103:6:Write_Register_with_I2C	1
+../Core/Src/main.c:119:5:main	2
+../Core/Src/main.c:182:6:SystemClock_Config	3
+../Core/Src/main.c:229:13:MX_I2C1_Init	2
+../Core/Src/main.c:263:13:MX_GPIO_Init	1
+../Core/Src/main.c:299:6:Error_Handler	1
